@@ -1,0 +1,130 @@
+.contact {
+  min-height: 100vh;
+  padding: 5rem 1rem;
+  display: flex;
+  align-items: center;
+}
+
+.container {
+  max-width: 56rem;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-align: center;
+  background: linear-gradient(to right, #22d3ee, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  text-align: center;
+  color: #9ca3af;
+  margin-bottom: 3rem;
+  font-size: 1.125rem;
+}
+
+.contentCard {
+  background: rgba(30, 41, 59, 0.5);
+  backdrop-filter: blur(8px);
+  border-radius: 0.75rem;
+  padding: 2rem;
+  border: 1px solid #334155;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Cartes contact */
+.contactCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  background: rgba(15, 23, 42, 0.5);
+  border-radius: 0.5rem;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.contactCard:hover {
+  background: #0f172a;
+}
+
+.icon {
+  color: #22d3ee;
+  transition: transform 0.3s;
+}
+
+.iconBlue {
+  color: #3b82f6;
+  transition: transform 0.3s;
+}
+
+.iconPurple {
+  color: #a855f7;
+  transition: transform 0.3s;
+}
+
+.contactCard:hover .icon,
+.contactCard:hover .iconBlue,
+.contactCard:hover .iconPurple {
+  transform: scale(1.1);
+}
+
+.contactText {
+  color: #9ca3af;
+  font-size: 0.875rem;
+  text-align: center;
+  word-break: break-all;
+  transition: color 0.3s;
+}
+
+.contactCard:hover .contactText {
+  color: #22d3ee;
+}
+
+.contactTextBlue {
+  color: #9ca3af;
+  font-size: 0.875rem;
+  transition: color 0.3s;
+}
+
+.contactCard:hover .contactTextBlue {
+  color: #3b82f6;
+}
+
+.contactTextPurple {
+  color: #9ca3af;
+  font-size: 0.875rem;
+  transition: color 0.3s;
+}
+
+.contactCard:hover .contactTextPurple {
+  color: #a855f7;
+}
+
+.footer {
+  text-align: center;
+}
+
+.footerText {
+  color: #9ca3af;
+  font-size: 0.875rem;
+}
+
+/* 📱 Tablet */
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
